@@ -1,17 +1,21 @@
-# chess_board
+# Chess Board
 
-A new Flutter project.
+A Flutter app that draws an 8x8 chess board using only basic layout widgets.
 
-## Getting Started
+## How It Works
 
-This project is a starting point for a Flutter application.
+- The board is a Row of 8 Columns, and each Column has 8 squares.
+- Each square is a Container, colored light or dark blue-grey.
+- The colors alternate to make the chess board pattern.
 
-A few resources to get you started if this is your first Flutter project:
+## Built With
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run the Project
+
+    git clone https://github.com/ubaid-baig/Chess_Board.git
+    cd Chess_Board
+    flutter pub get
+    flutter run
